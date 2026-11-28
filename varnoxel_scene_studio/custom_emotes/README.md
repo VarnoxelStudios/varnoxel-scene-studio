@@ -1,0 +1,1 @@
+Add YCDs to stream. In favorites.lua add Studio.favorites[#Studio.favorites+1] = {"Name","dictionary","clip",props={{model="prop_pencil_01",bone=58866,offset={0.08,-0.01,0,-120,0,0}}}}. props is optional. Offset values are x,y,z,rx,ry,rz. Restart resource.
